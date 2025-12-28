@@ -1,0 +1,5 @@
+{
+  "name": "ChemQuest",
+  "description": "An interactive gamified quiz application for HKDSE Chemistry students to master the 'Planet Earth' module, featuring real public exam questions and detailed explanations.",
+  "requestFramePermissions": []
+}
